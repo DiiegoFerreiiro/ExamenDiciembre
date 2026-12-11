@@ -2,6 +2,8 @@ package edu.diego.examenDiciembre.Biblioteca.Entity;
 
 import java.time.LocalDate;
 
+import org.hibernate.mapping.ManyToOne;
+
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -21,5 +23,34 @@ public class Prestamo {
 
     @Column(nullable = false)
     private Integer dias;
+
+    @ManyToOne()
+
+    public Prestamo() {
+    }
+
+    public long getId() {
+        return id;
+    }
+
+    public void setId(long id) {
+        this.id = id;
+    }
+
+    public LocalDate getFecha() {
+        return fecha;
+    }
+
+    public void setFecha(LocalDate fecha) {
+        this.fecha = fecha;
+    }
+
+    public Integer getDias() {
+        return dias;
+    }
+
+    public void setDias(Integer dias) {
+        this.dias = dias;
+    }
 
 }
